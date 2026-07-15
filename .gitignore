@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+
+# Model Files
+*.h5
+
+# Dataset
+*.csv
+
+# Saved Objects
+*.save
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
